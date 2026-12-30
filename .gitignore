@@ -1,0 +1,8 @@
+/dist/CisTrace_1.1.0.html
+/reference/GRCh38.json
+/test-output/
+/reproduced-results/
+/raw/
+__pycache__/
+*.pyc
+.DS_Store

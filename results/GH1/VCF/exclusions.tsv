@@ -1,0 +1,339 @@
+input_line_or_fasta_record	reason
+5	Gene body
+6	Gene body
+7	Gene body
+8	Gene body
+9	Gene body
+10	Gene body
+11	Gene body
+12	Gene body
+13	Gene body
+14	Gene body
+15	Gene body
+16	Gene body
+17	Gene body
+18	Gene body
+19	Gene body
+20	Gene body
+21	Gene body
+22	Gene body
+23	Gene body
+24	Gene body
+25	Gene body
+26	Gene body
+27	Gene body
+28	Gene body
+29	Gene body
+30	Gene body
+31	Gene body
+32	Gene body
+33	Gene body
+34	Gene body
+35	Gene body
+36	Gene body
+37	Gene body
+38	Gene body
+39	Gene body
+40	Gene body
+41	Gene body
+42	Gene body
+43	Gene body
+44	Gene body
+45	Gene body
+46	Gene body
+47	Gene body
+48	Gene body
+49	Gene body
+50	Gene body
+51	Gene body
+52	Gene body
+53	Gene body
+54	Gene body
+55	Gene body
+56	Gene body
+57	Gene body
+58	Gene body
+59	Gene body
+60	Gene body
+61	Gene body
+62	Gene body
+63	Gene body
+64	Gene body
+65	Gene body
+66	Gene body
+67	Gene body
+68	Gene body
+69	Gene body
+70	Gene body
+71	Gene body
+72	Gene body
+73	Gene body
+74	Gene body
+75	Gene body
+76	Gene body
+77	Gene body
+78	Gene body
+79	Gene body
+80	Gene body
+81	Gene body
+82	Gene body
+83	Gene body
+84	Gene body
+85	Gene body
+86	Gene body
+87	Gene body
+88	Gene body
+89	Gene body
+90	Gene body
+91	Gene body
+92	Gene body
+93	Gene body
+94	Gene body
+95	Gene body
+96	Gene body
+97	Gene body
+98	Gene body
+99	Gene body
+100	Gene body
+101	Gene body
+102	Gene body
+103	Gene body
+104	Gene body
+105	Gene body
+106	Gene body
+107	Gene body
+108	Gene body
+109	Gene body
+111	Gene body
+112	Gene body
+113	Gene body
+114	Gene body
+115	Gene body
+116	Gene body
+117	Gene body
+118	Gene body
+119	Gene body
+120	Gene body
+121	Gene body
+122	Gene body
+123	Gene body
+124	Gene body
+125	Gene body
+126	Gene body
+127	Gene body
+128	Gene body
+129	Gene body
+130	Gene body
+131	Gene body
+132	Gene body
+133	Gene body
+134	Gene body
+135	Gene body
+136	Gene body
+137	Gene body
+138	Gene body
+139	Gene body
+140	Gene body
+141	Gene body
+142	Gene body
+143	Gene body
+144	Gene body
+145	Gene body
+146	Gene body
+147	Gene body
+148	Gene body
+149	Gene body
+150	Gene body
+151	Promoter or PLS
+152	Promoter or PLS
+153	Promoter or PLS
+154	Promoter or PLS
+155	Promoter or PLS
+170	Promoter or PLS
+182	Promoter or PLS
+183	Gene body
+184	Gene body
+185	Gene body
+186	Gene body
+187	Gene body
+188	Gene body
+189	Gene body
+190	Gene body
+191	Gene body
+192	Gene body
+193	Gene body
+194	Gene body
+195	Gene body
+196	Gene body
+197	Gene body
+198	Gene body
+199	Gene body
+200	Gene body
+201	Gene body
+202	Gene body
+203	Gene body
+204	Gene body
+205	Gene body
+206	Gene body
+207	Gene body
+208	Gene body
+243	Gene body
+244	Gene body
+245	Promoter or PLS
+246	Promoter or PLS
+247	Promoter or PLS
+248	Promoter or PLS
+249	Promoter or PLS
+250	Promoter or PLS
+251	Promoter or PLS
+252	Promoter or PLS
+253	Promoter or PLS
+254	Promoter or PLS
+255	Promoter or PLS
+256	Promoter or PLS
+257	Promoter or PLS
+258	Promoter or PLS
+271	Promoter or PLS
+272	Promoter or PLS
+273	Promoter or PLS
+274	Promoter or PLS
+275	Promoter or PLS
+328	Gene body
+329	Promoter or PLS
+330	Promoter or PLS
+331	Promoter or PLS
+332	Promoter or PLS
+333	Promoter or PLS
+334	Promoter or PLS
+359	Gene body
+360	Gene body
+361	Gene body
+362	Gene body
+363	Gene body
+364	Promoter or PLS
+365	Promoter or PLS
+366	Gene body
+367	Gene body
+368	Gene body
+369	Gene body
+370	Gene body
+371	Gene body
+372	Gene body
+373	Gene body
+374	Gene body
+375	Promoter or PLS
+376	Promoter or PLS
+377	Promoter or PLS
+378	Promoter or PLS
+379	Promoter or PLS
+391	Gene body
+392	Gene body
+393	Gene body
+394	Gene body
+395	Gene body
+396	Gene body
+397	Gene body
+398	Gene body
+399	Promoter or PLS
+400	Promoter or PLS
+401	Promoter or PLS
+402	Promoter or PLS
+403	Promoter or PLS
+404	Promoter or PLS
+410	Gene body
+411	Gene body
+412	Gene body
+413	Gene body
+414	Gene body
+415	Gene body
+416	Gene body
+417	Gene body
+418	Gene body
+419	Gene body
+420	Gene body
+421	Gene body
+422	Gene body
+423	Gene body
+424	Gene body
+425	Gene body
+426	Gene body
+427	Gene body
+428	Gene body
+429	Gene body
+430	Gene body
+431	Gene body
+432	Gene body
+433	Gene body
+434	Gene body
+435	Gene body
+436	Gene body
+437	Gene body
+438	Gene body
+439	Gene body
+440	Gene body
+441	Gene body
+442	Gene body
+443	Gene body
+444	Gene body
+445	Gene body
+446	Promoter or PLS
+447	Promoter or PLS
+448	Promoter or PLS
+468	Gene body
+469	Gene body
+470	Gene body
+471	Gene body
+472	Gene body
+473	Gene body
+474	Gene body
+475	Gene body
+476	Gene body
+477	Gene body
+478	Gene body
+479	Gene body
+480	Gene body
+481	Gene body
+482	Gene body
+483	Gene body
+484	Gene body
+485	Gene body
+486	Gene body
+487	Gene body
+488	Gene body
+489	Gene body
+490	Gene body
+491	Gene body
+492	Gene body
+493	Gene body
+494	Gene body
+495	Promoter or PLS
+496	Promoter or PLS
+497	Promoter or PLS
+498	Promoter or PLS
+499	Promoter or PLS
+500	Promoter or PLS
+537	Gene body
+538	Gene body
+539	Gene body
+540	Gene body
+541	Gene body
+542	Gene body
+543	Gene body
+544	Gene body
+545	Gene body
+546	Gene body
+547	Gene body
+548	Gene body
+549	Gene body
+550	Gene body
+551	Gene body
+552	Gene body
+553	Gene body
+554	Gene body
+555	Gene body
+556	Gene body
+557	Gene body
+558	Gene body
+559	Gene body
+560	Gene body
+561	Gene body

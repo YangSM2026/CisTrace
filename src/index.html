@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; worker-src blob:; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CisTrace · Intergenic regulatory screen</title>
+<style>/*THEME*/</style>
+</head>
+<body>
+<header><div class="shell head">
+<div class="brand" title="CisTrace 1.1">
+<svg width="37" height="37" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke-width="4" stroke-linecap="round"><path stroke="#079989" d="M4 16v8m6-15v16m6-21v13m6-6v3m6-4v7m6-1v8"/><path stroke="#16375a" d="M10 31v-1m6 6V25m6 9V21m6 9v-6"/></svg>
+CisTrace</div>
+<nav id="nav"><button data-view="screen" class="current"><i data-i="scan"></i>Screen</button><button data-view="patterns"><i data-i="pattern"></i>Patterns</button><button data-view="log"><i data-i="list"></i>Run log</button></nav>
+<div class="headerRight"><span class="privacy"><i data-i="lock"></i>Local only</span><button class="plain" data-act="guide"><i data-i="help"></i>Guide</button></div>
+</div></header>
+<main class="shell">
+<section class="titleline">
+<div><div class="inline"><h1 id="title">Intergenic screen</h1><span class="sample" id="demo"><i data-i="flask"></i>NCBI · GIAB HG002</span></div><div id="subtitle" class="sub"></div></div>
+<div class="actions">
+<div class="anchor"><button id="export" data-act="export" aria-expanded="false"><i data-i="download"></i>Export<i data-i="down"></i></button>
+<div id="menu" class="menu" hidden></div></div>
+<button class="primary" data-act="new"><i data-i="plus"></i>New screen</button>
+</div>
+</section>
+<div id="message"></div>
+<div id="screen">
+<section id="stats" class="panel"></section>
+<section class="panel locus" id="locus"></section>
+<div class="row">
+<section id="tablebox" class="panel results">
+<div class="resultTop"><h2>Results <span id="count" class="pill"></span></h2>
+<div class="tools"><label class="search"><i data-i="search"></i><input id="search" type="search" placeholder="Search locus or motif" aria-label="Search results"></label><button data-act="filters" id="filtersBtn"><i data-i="filter"></i>Filters</button></div></div>
+<div id="filters" hidden></div><div id="focusFilter"></div>
+<div id="results"></div>
+</section>
+<aside class="panel" id="details"></aside>
+</div>
+</div>
+<section id="patterns" hidden></section>
+<section id="log" hidden></section>
+<footer><span>Research use only. A motif match does not establish binding, a target gene or a change in expression.</span><button class="link" data-act="clear">Clear session</button></footer>
+</main>
+<dialog id="setup">
+<form id="newForm" autocomplete="off">
+<div class="dialogHead"><h2>New screen</h2><button type="button" class="plain sq" data-close title="Close"><i data-i="x"></i></button></div>
+<div class="dialogBody">
+<div class="seg" id="modes">
+<button type="button" data-mode="vcf" class="on"><i data-i="variant"></i>Variants · VCF</button>
+<button type="button" data-mode="fasta"><i data-i="dna"></i>Sequences · FASTA</button>
+<button type="button" data-mode="bed"><i data-i="region"></i>Intervals · BED</button></div>
+<div class="sub" id="modeHint"></div>
+<div class="inputLabel"><strong id="queryName">Variant calls</strong><button type="button" class="link" id="togglePaste" data-act="paste">Paste text</button></div>
+<div id="pickMain"></div><textarea id="paste" spellcheck="false" aria-label="Paste input" rows="5" hidden></textarea>
+<div class="formgrid">
+<label>Genome assembly<select id="build"><option value="GRCh38">Human GRCh38 / hg38</option><option value="GRCh37">Human GRCh37 / hg19</option><option value="Custom">Other assembly</option></select></label>
+<label>Gene and promoter filter<select id="mask"><option value="strict">Require annotation</option><option value="explore">Allow unverified locations</option></select></label>
+</div>
+<div id="splitWrap" hidden><label class="check"><input type="checkbox" id="splitFasta">Keep intergenic stretches within long FASTA records</label><p class="hint">For mapped genomic DNA. Remove gene and promoter bases and scan each remaining stretch separately. Leave off to assess intact windows.</p></div>
+<label class="check" id="builtLabel"><input checked type="checkbox" id="bundled">Use bundled NCBI RefSeq 110 and ENCODE4 tracks for GRCh38</label><p class="hint" id="maskText"></p>
+<div id="files" class="formgrid"></div>
+<details id="more"><summary>Screen settings and custom profiles</summary>
+<div class="formgrid settings">
+<label>Upstream of TSS (bp)<input type="number" id="up" value="2000" min="0" max="100000" required></label>
+<label>Downstream of TSS (bp)<input type="number" id="down" value="500" min="0" max="100000" required></label>
+<label>Minimum relative score (%)<input type="number" id="threshold" min="50" max="100" value="85" step="0.1" required></label>
+<label id="deltaWrap">Minimum |Δ| in bits<input id="delta" type="number" value="2" min="0.01" max="50" step="0.01" required></label>
+<label>Pattern length (k)<select id="k"><option>4</option><option>5</option><option selected>6</option><option>7</option><option>8</option></select></label>
+<div id="panelInput"></div></div>
+<label class="check" id="passWrap"><input id="pass" type="checkbox">Require FILTER = PASS for VCF calls</label>
+</details>
+<p class="hint"><i data-i="lock"></i>Files stay in this tab. Use de-identified data and keep exports private.</p>
+<div id="error" class="warn" role="alert" hidden></div>
+</div>
+<div class="dialogFoot"><button type="button" data-act="example" class="plain" id="example">NCBI VCF example</button><div class="actions"><button type="button" data-close>Cancel</button><button class="primary" type="submit"><i data-i="scan"></i>Run screen</button></div></div>
+</form></dialog>
+<dialog id="guide">
+<div class="dialogHead"><h2>Screening guide</h2><button class="plain sq" data-close aria-label="Close guide"><i data-i="x"></i></button></div>
+<div class="dialogBody prose">
+<h3>Explore public NCBI data</h3>
+<p>Choose MC4R, MEN1, AIP or GH1 in the region menu. Switch between sites from the <a href="https://www.nist.gov/programs-projects/genome-bottle" target="_blank" rel="noreferrer">GIAB HG002 v4.2.1</a> public VCF and actual 101-base RefSeq windows centered on ENCODE distal enhancer-like sites. The FASTA controls are non-overlapping genomic windows selected for similar GC content. In FASTA mode, <b>Scan full region</b> starts from the complete RefSeq interval without preselecting enhancers. The run log lists source links. Region names describe location only.</p>
+<h3>Start with one of two questions</h3>
+<p><b>Which variants might affect regulatory DNA?</b> Choose VCF. For GRCh38, RefSeq gene spans and ENCODE SCREEN elements are included. Supplying your own file replaces that track. Add matching reference DNA to compare the two alleles at each single-nucleotide variant.</p>
+<p><b>Which patterns recur in a collection of regions?</b> Choose FASTA. Include coordinates for intergenic filtering, or allow unverified locations for standalone DNA. A separate background FASTA enables an exploratory enrichment test. For BED, provide a reference FASTA to obtain sequences.</p>
+<div class="actions"><button data-guide-demo="vcf">VCF example</button><button data-guide-demo="fasta">FASTA example</button><button data-act="templates">Regional files</button></div>
+<h3>Input formats</h3>
+<ul><li><b>VCF or tab-separated table</b> with CHROM, POS, REF, ALT. POS starts at 1. Split ALT alleles are evaluated separately. GT requires at least one called carrier when present. PASS and unfiltered “.” are accepted by default. Duplicate alleles retain the first qualifying row. Indels and MNVs receive interval evidence only.</li>
+<li><b>FASTA</b> accepts GRCh38 RefSeq accessions such as <code>&gt;NC_000018.10:60100001-60100101</code>. It uses forward genomic sequence and 1-based inclusive headers such as <code>&gt;chr11:100001-100061</code> for a 61-base region. A simple query header such as <code>&gt;region_A</code> has no known location. Non-ACGT IUPAC bases interrupt motif windows.</li>
+<li><b>Reference FASTA</b> accepts coordinate tiles, or chromosome records starting at base 1, such as <code>&gt;chr11</code>. Provide at least 20 bp on both sides for the built-in panel. Use an uncompressed whole-genome FASTA with its matching <code>.fai</code>. REF mismatches are excluded.</li>
+<li><b>BED</b> uses tab-separated 0-based, half-open coordinates. Gene files must contain complete gene or transcript spans in BED6 with strand, or GENCODE GTF. Exons alone are insufficient.</li>
+<li><b>Regulatory BED</b> accepts SCREEN cCRE classes, UCSC ENCODE4 text BED, or custom columns <code>chrom start end ID class tissue linked_gene method</code> separated by tabs. The last three are optional. Class examples include dELS, pELS, CTCF, Silencer and PLS. Plain BED3/4 is labeled as a region unless a class is recognized. PLS is masked. Gene links are supplied evidence only.</li>
+<li><b>Custom profiles</b> replace the 32 human profiles. Supply JASPAR count matrices with a <code>&gt;ID name</code> header and four labeled rows. The complete panel is listed in the run log.</li></ul>
+<h3>How to read results</h3>
+<p>A verified record lies outside the supplied gene spans, strand-aware transcription start site (TSS) windows and any recognized promoter-like elements. By default, any overlap removes the entire query. For long genomic FASTA files, select <b>Keep intergenic stretches</b> to remove just the masked bases. Each continuous stretch is a new record with genomic coordinates. The original record number is preserved. Use intact length-matched windows for enrichment. Completeness depends on your annotations. A nearest TSS indicates proximity only. “Both” means at least one passing site overlaps an element within the record. “Separate sites” means the record contains both types of evidence at different positions. “No signal” means no reported hits from available inputs. See the motif status before interpreting missing evidence. The same assembly must be used throughout. Build checks detect explicit conflicts but cannot verify unlabelled files.</p>
+<p>Motif scores use log₂ odds with 0.5 added to each nucleotide count and a uniform background. The relative score scales a motif between its theoretical minimum and maximum. It is not a probability. Both strands are tested. For SNVs, the stronger allele must reach the threshold and the absolute ALT minus REF bit difference must pass the change filter. Gain and loss cross the threshold. Stronger and weaker stay above it. These labels describe the sequence score only.</p>
+<p>Patterns count each record once per motif and direction. K-mers are grouped with their reverse complements. For VCF, only words appearing or disappearing across a substitution are counted. FASTA enrichment uses a one-sided Fisher test and Benjamini–Hochberg correction separately across all profiles and all possible canonical words for the chosen k. Profile tests count each sequence once and require a callable window of the profile length. Use independent windows of similar length, GC content, repeat content and mappability. These are exploratory tests.</p>
+<h3>Resources and limits</h3>
+<p>Obtain matching annotations from <a href="https://www.gencodegenes.org/human/" target="_blank" rel="noreferrer">GENCODE</a> and <a href="https://screen.wenglab.org/downloads" target="_blank" rel="noreferrer">ENCODE SCREEN</a>. The app includes NCBI RefSeq release 110 gene and RNA spans and ENCODE4 SCREEN elements for GRCh38 chromosomes 1–22, X and Y. Other assemblies require your own tracks. Complete genome FASTA is not included.</p>
+<p>Up to 100,000 records, 8 Mb of query DNA and 250,000 reported sites per screen. For larger files, prepare targeted subsets. A whole-exome capture cannot reveal unsequenced intergenic sites. Call variants before import if starting from FASTQ, BAM or CRAM.</p>
+<p>Sources include <a href="https://doi.org/10.1038/s41586-025-09909-9" target="_blank" rel="noreferrer">Moore et al., Nature</a> and <a href="https://doi.org/10.1093/nar/gkaf1209" target="_blank" rel="noreferrer">JASPAR 2026</a>. The bundled count data come from <a href="https://jaspar.elixir.no/" target="_blank" rel="noreferrer">JASPAR</a> under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>. Profile versions are pinned.</p>
+</div></dialog>
+<dialog id="busy"><div class="dialogBody"><h2>Screening locally</h2><p id="progress" aria-live="polite"></p><progress></progress><button data-act="stop">Cancel run</button></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script>/*CORE*/</script><script>/*DATA*/</script><script>/*EXPORT*/</script><script>/*APP*/</script>
+</body></html>

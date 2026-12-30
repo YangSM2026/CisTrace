@@ -1,0 +1,5 @@
+region_label	assembly	accession	start1	end1	vcf_sites	alt_alleles	gene_body	promoter_or_PLS	outside_masks	snv_scored	element_overlap	motif_change	both	fasta_input	fasta_retained	control_windows	motif_sites	profiles_present	canonical_6mers_present	total_refseq_bases	intergenic_bases	intergenic_stretches	full_region_motif_sites
+MC4R	GRCh38	NC_000018.10	60100001	60450000	142	143	3	3	137	111	10	43	3	61	58	58	362	28	1560	350000	327655	6	20492
+MEN1	GRCh38	NC_000011.10	64650001	64950000	348	352	299	15	38	28	22	15	11	353	38	38	246	26	1395	300000	29145	6	1951
+AIP	GRCh38	NC_000011.10	67350001	67650000	220	221	84	18	119	97	35	47	17	268	88	88	584	30	1793	300000	102676	12	6369
+GH1	GRCh38	NC_000017.11	63750001	64050000	557	559	284	54	221	186	64	74	24	257	98	98	689	28	1791	300000	93732	13	6552

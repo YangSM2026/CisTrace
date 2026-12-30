@@ -1,0 +1,12 @@
+chrDemo	108300	109950	CRE-01	dELS	Synthetic	SYN1	Demo link
+chrDemo	111050	112500	CRE-02	CTCF	Synthetic	SYN1	Demo link
+chrDemo	113380	114100	CRE-03	Silencer	Synthetic	.	.
+chrDemo	114960	117540	CRE-04	dELS	Synthetic	SYN1	Demo link
+chrDemo	119040	120700	CRE-05	pELS	Synthetic	SYN2	Demo link
+chrDemo	123280	124550	CRE-06	dELS	Synthetic	.	.
+chrDemo	125100	125800	CRE-07	PLS	Synthetic	SYN2	Demo link
+chrDemo	135160	136850	CRE-08	CTCF	Synthetic	SYN2	Demo link
+chrDemo	138880	140040	CRE-09	dELS	Synthetic	.	.
+chrDemo	142650	144600	CRE-10	Silencer	Synthetic	SYN3	Demo link
+chrDemo	146650	148500	CRE-11	dELS	Synthetic	SYN3	Demo link
+chrDemo	149800	151240	CRE-12	pELS	Synthetic	.	.

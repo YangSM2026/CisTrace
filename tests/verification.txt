@@ -1,0 +1,104 @@
+✔ 32 distinct named human profiles, pinned counts (55.852242ms)
+✔ malformed and uninformative profiles fail closed (5.570122ms)
+✔ both strands and analytic log odds (15.777979ms)
+✔ SNV score delta and same-window gain, loss and reverse strand (13.972482ms)
+✔ half-open boundaries and strand-aware TSS windows (155.235996ms)
+✔ GENCODE GTF gene and transcript spans, intron, and exon-only rejection (10.250942ms)
+✔ exclude entire interval at mask edge and detect missing contigs (7.222896ms)
+✔ nested interval queries agree with a brute force oracle (46.465529ms)
+✔ SCREEN BED, UCSC class, PLS exclusion and supplied gene link (5.987266ms)
+✔ genotypes, phased multiallelic splitting, duplicate/filter exclusions and symbolic alleles (22.810956ms)
+✔ reference positions, REF mismatch, no tile, insertion masking, no unsupported scoring (2.49881ms)
+✔ SNV sequence context cannot cross an excluded boundary (0.522856ms)
+✔ mapped FASTA exact span, co-location and unverified plain names (1.549076ms)
+✔ build conflict and ambiguous FASTA tiles rejected (28.484255ms)
+✔ plain, gzip, and multiblock BGZF (226.322452ms)
+✔ indexed FASTA spans CRLF lines and chromosome boundaries (6.914717ms)
+✔ canonical words counted once per record and exact Fisher correction family (1.419148ms)
+✔ VCF word changes span the SNV and link back to each allele (7.975ms)
+✔ isolated VCF fixture and exclusion accounting (122.3931ms)
+✔ BED and mapped FASTA agree when given identical DNA (307.781959ms)
+✔ FASTA profile enrichment excludes short sequences, pools both strands and corrects across all profiles (2.083779ms)
+✔ canonical k-mer count family for odd k and missing background (0.412017ms)
+MC4R VCF [142,143,137,111,10,43,3,{"Gene body":3,"Promoter or PLS":3}]
+✔ MC4R HG002 VCF and RefSeq comparison (1427.79561ms)
+MC4R FASTA [61,58,362,28,1560,0.4117446227381359,0.4117446227381359]
+✔ MC4R NCBI windows, matched controls and BED (966.616659ms)
+MEN1 VCF [348,352,38,28,22,15,11,{"Gene body":299,"Promoter or PLS":15}]
+✔ MEN1 HG002 VCF and RefSeq comparison (656.864775ms)
+MEN1 FASTA [353,38,246,26,1395,0.5513288170922356,0.5406461698801459]
+✔ MEN1 NCBI windows, matched controls and BED (1915.966555ms)
+AIP VCF [220,221,119,97,35,47,17,{"Gene body":84,"Promoter or PLS":18}]
+✔ AIP HG002 VCF and RefSeq comparison (558.988077ms)
+AIP FASTA [268,88,584,30,1793,0.5126012601260126,0.5129387938793879]
+✔ AIP NCBI windows, matched controls and BED (1988.360522ms)
+GH1 VCF [557,559,221,186,64,74,24,{"Gene body":284,"Promoter or PLS":54}]
+✔ GH1 HG002 VCF and RefSeq comparison (711.653438ms)
+GH1 FASTA [257,98,689,28,1791,0.5254596888260255,0.5215194988886643]
+✔ GH1 NCBI windows, matched controls and BED (1695.281098ms)
+✔ reject RefSeq/assembly mismatches (3.079789ms)
+MC4R whole RefSeq [350000,22345,327655,6,20492]
+✔ MC4R full RefSeq interval mask subtraction and basewise verification (4343.364894ms)
+MEN1 whole RefSeq [300000,270855,29145,6,1951]
+✔ MEN1 full RefSeq interval mask subtraction and basewise verification (853.297242ms)
+AIP whole RefSeq [300000,197324,102676,12,6369]
+✔ AIP full RefSeq interval mask subtraction and basewise verification (719.08774ms)
+GH1 whole RefSeq [300000,206268,93732,13,6552]
+✔ GH1 full RefSeq interval mask subtraction and basewise verification (714.133338ms)
+ℹ tests 35
+ℹ suites 0
+ℹ pass 35
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 19703.152617
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.008s
+
+OK
+All file serializers completed.
+CisTrace_MC4R_BED_locus.pptx 63 editable objects
+CisTrace_MC4R_FASTA_locus.pptx 63 editable objects
+CisTrace_FASTA_locus.pptx 73 editable objects
+CisTrace_MC4R_VCF_locus.pptx 86 editable objects
+CisTrace_MC4R_BED_screen.zip row counts, headers and ZIP verified
+CisTrace_MC4R_FASTA_screen.zip row counts, headers and ZIP verified
+CisTrace_MC4R_Regional_FASTA_screen.zip row counts, headers and ZIP verified
+CisTrace_MC4R_VCF_screen.zip row counts, headers and ZIP verified
+motifs 28 observed, max absolute P difference 5.750955267558311e-14 max BH difference 3.8746783559417963e-14
+words 1560 observed, max absolute P difference 6.461498003318411e-14 max BH difference 0.0
+All file serializers completed.
+CisTrace_MEN1_VCF_locus.pptx 116 editable objects
+CisTrace_MEN1_BED_locus.pptx 117 editable objects
+CisTrace_FASTA_locus.pptx 64 editable objects
+CisTrace_MEN1_FASTA_locus.pptx 117 editable objects
+CisTrace_MEN1_FASTA_screen.zip row counts, headers and ZIP verified
+CisTrace_MEN1_Regional_FASTA_screen.zip row counts, headers and ZIP verified
+CisTrace_MEN1_VCF_screen.zip row counts, headers and ZIP verified
+CisTrace_MEN1_BED_screen.zip row counts, headers and ZIP verified
+motifs 26 observed, max absolute P difference 2.1094237467877974e-14 max BH difference 0.0
+words 1395 observed, max absolute P difference 2.4868995751603507e-14 max BH difference 0.0
+All file serializers completed.
+CisTrace_AIP_VCF_locus.pptx 135 editable objects
+CisTrace_FASTA_locus.pptx 55 editable objects
+CisTrace_AIP_BED_locus.pptx 145 editable objects
+CisTrace_AIP_FASTA_locus.pptx 145 editable objects
+CisTrace_AIP_Regional_FASTA_screen.zip row counts, headers and ZIP verified
+CisTrace_AIP_VCF_screen.zip row counts, headers and ZIP verified
+CisTrace_AIP_BED_screen.zip row counts, headers and ZIP verified
+CisTrace_AIP_FASTA_screen.zip row counts, headers and ZIP verified
+motifs 30 observed, max absolute P difference 1.1468603844377867e-13 max BH difference 9.103828801926284e-14
+words 1793 observed, max absolute P difference 1.7685852782278744e-13 max BH difference 4.779510121011299e-14
+All file serializers completed.
+CisTrace_FASTA_locus.pptx 76 editable objects
+CisTrace_GH1_VCF_locus.pptx 155 editable objects
+CisTrace_GH1_FASTA_locus.pptx 91 editable objects
+CisTrace_GH1_BED_locus.pptx 91 editable objects
+CisTrace_GH1_BED_screen.zip row counts, headers and ZIP verified
+CisTrace_GH1_FASTA_screen.zip row counts, headers and ZIP verified
+CisTrace_GH1_Regional_FASTA_screen.zip row counts, headers and ZIP verified
+CisTrace_GH1_VCF_screen.zip row counts, headers and ZIP verified
+motifs 28 observed, max absolute P difference 3.838040996129166e-13 max BH difference 3.8469227803261674e-13
+words 1791 observed, max absolute P difference 5.516698209362403e-13 max BH difference 2.7056135110115065e-13

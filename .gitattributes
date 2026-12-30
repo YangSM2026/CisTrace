@@ -1,0 +1,4 @@
+* -text
+*.pptx binary
+dist/GRCh38.*.js -diff
+dist/index.html -diff

@@ -1,0 +1,37 @@
+##fileformat=VCFv4.2
+##reference=SYNTHETIC_ONLY
+##contig=<ID=chrDemo,length=200000>
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	DemoA	DemoB	DemoC
+chrDemo	102080	var1	T	C	80	PASS	.	GT	0/0	0/1	0/1
+chrDemo	106280	var2	G	A	80	PASS	.	GT	0/1	0/0	0/0
+chrDemo	108980	var3	G	A	80	PASS	.	GT	0/1	0/1	0/0
+chrDemo	109480	var4	A	G	80	PASS	.	GT	0/0	0/0	0/1
+chrDemo	111520	var5	G	C	80	PASS	.	GT	0/1	0/1	0/1
+chrDemo	112140	var6	G	A	80	PASS	.	GT	0/1	0/0	0/0
+chrDemo	113720	var7	G	T	80	PASS	.	GT	0/0	0/1	0/1
+chrDemo	115900	var8	A	G	80	PASS	.	GT	0/1	0/0	0/0
+chrDemo	116590	var9	G	A	80	PASS	.	GT	0/1	0/1	0/1
+chrDemo	118520	var10	T	C	80	PASS	.	GT	0/0	0/0	0/1
+chrDemo	119630	var11	G	T	80	PASS	.	GT	0/1	0/1	0/0
+chrDemo	121490	var12	C	T	80	PASS	.	GT	0/1	0/0	0/0
+chrDemo	123720	var13	T	C	80	PASS	.	GT	0/0	0/1	0/1
+chrDemo	125380	var14	G	A	80	PASS	.	GT	0/1	0/0	0/0
+chrDemo	127430	var15	A	G	80	PASS	.	GT	0/1	0/1	0/0
+chrDemo	129300	var16	A	G	80	PASS	.	GT	0/0	0/0	0/1
+chrDemo	131200	var17	T	C	80	PASS	.	GT	0/1	0/1	0/1
+chrDemo	134300	var18	A	G	80	PASS	.	GT	0/1	0/0	0/0
+chrDemo	135900	var19	C	G	80	PASS	.	GT	0/0	0/1	0/1
+chrDemo	137800	var20	A	G	80	PASS	.	GT	0/1	0/0	0/0
+chrDemo	139360	var21	A	G	80	PASS	.	GT	0/1	0/1	0/1
+chrDemo	141530	var22	A	G	80	PASS	.	GT	0/0	0/0	0/1
+chrDemo	143340	var23	G	T	80	PASS	.	GT	0/1	0/1	0/0
+chrDemo	144160	var24	G	A	80	PASS	.	GT	0/1	0/0	0/0
+chrDemo	147040	var25	G	A	80	PASS	.	GT	0/0	0/1	0/1
+chrDemo	147910	var26	A	C	80	PASS	.	GT	0/1	0/0	0/0
+chrDemo	149010	var27	G	A	80	PASS	.	GT	0/1	0/1	0/0
+chrDemo	150600	var28	A	G	80	PASS	.	GT	0/0	0/0	0/1
+chrDemo	152900	var29	G	A	80	PASS	.	GT	0/1	0/1	0/1
+chrDemo	156400	var30	G	A	80	PASS	.	GT	0/1	0/0	0/0
+chrDemo	118860	var31	C	A	9	LowQual	.	GT	0/0	0/1	0/0
+chrDemo	134120	var32	A	T	80	PASS	.	GT	0/0	0/0	0/0

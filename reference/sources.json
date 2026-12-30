@@ -1,0 +1,13 @@
+{
+  "assembly": "GRCh38.p14",
+  "genes": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9606/110/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_genomic.gff.gz",
+    "sha256": "e7afdb4c789fdd03e0088afd1f57e466513301d23934861833fc4c0cf25c5220",
+    "spans": 108547
+  },
+  "elements": {
+    "url": "https://downloads.wenglab.org/Registry-V4/GRCh38-cCREs.bed",
+    "sha256": "a292aea64edea7efbef275140b78116efdef1bea5b729dc9e5513421dc868dda",
+    "records": 2348854
+  }
+}

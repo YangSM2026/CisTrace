@@ -1,0 +1,138 @@
+source_line_or_record	build	chrom	start1	end1_mask	input_id	ref	alt	carriers	filter	location_status	motif_status	evidence	element_ids	classes	tissues	supplied_links	link_methods	nearest_TSS_gene	distance_bp	n_sites	top_profile	top_factor	top_site_direction	top_delta_bits	top_relative_score	top_alt_relative_score
+5	GRCh38	chr18	60116449	60116449		G	A		PASS	outside supplied masks	Scanned	No signal						RPS3AP49	33102	0						
+6	GRCh38	chr18	60116855	60116857		CAT	C		PASS	outside supplied masks	Indel / MNV	No signal						RPS3AP49	32694	0						
+7	GRCh38	chr18	60122170	60122170		A	G		PASS	outside supplied masks	Scanned	Motif only						RPS3AP49	27381	1	MA0132.2	PDX1	Loss	-13.799787528544284	0.8555717821440499	0.6772276204027665
+8	GRCh38	chr18	60126556	60126557		C	CT		PASS	outside supplied masks	Indel / MNV	No signal						RPS3AP49	22994	0						
+9	GRCh38	chr18	60130586	60130586		A	G		PASS	outside supplied masks	Scanned	Track only	EH38E3272325	CTCF				RPS3AP49	18965	0						
+10	GRCh38	chr18	60136658	60136658		C	G		PASS	outside supplied masks	Scanned	No signal						RPS3AP49	12893	0						
+11	GRCh38	chr18	60137109	60137109		T	A		PASS	outside supplied masks	Scanned	Motif only						RPS3AP49	12442	4	MA0132.2	PDX1	Loss	-13.799787528544284	0.8911588541145973	0.7128146923733139
+12	GRCh38	chr18	60141488	60141489		T	TA		PASS	outside supplied masks	Indel / MNV	No signal						RPS3AP49	8062	0						
+13	GRCh38	chr18	60141701	60141701		G	A		PASS	outside supplied masks	Scanned	No signal						RPS3AP49	7850	0						
+14	GRCh38	chr18	60144251	60144252		A	AATAAATACATAC		PASS	outside supplied masks	Indel / MNV	Track only	EH38E3272326	dELS				RPS3AP49	5299	0						
+16	GRCh38	chr18	60156823	60156824		CA	C		PASS	outside supplied masks	Indel / MNV	No signal						RNU4-17P	6743	0						
+17	GRCh38	chr18	60161072	60161073		G	GT		PASS	outside supplied masks	Indel / MNV	No signal						RNU4-17P	2494	0						
+18	GRCh38	chr18	60167071	60167071		A	G		PASS	outside supplied masks	Scanned	Motif only						RNU4-17P	3504	1	MA0137.4	STAT1	Loss	-12.82356627364535	0.8733316536569401	0.755934884941659
+19	GRCh38	chr18	60169407	60169407		T	C		PASS	outside supplied masks	Scanned	Motif only						RNU4-17P	5840	3	MA0079.3	SP1	Gain	14.092509404155976	0.8043769025944463	0.9132576198212069
+20	GRCh38	chr18	60171098	60171098		C	T		PASS	outside supplied masks	Scanned	No signal						RNU4-17P	7531	0						
+21	GRCh38	chr18	60181599	60181599		T	C		PASS	outside supplied masks	Scanned	Motif only						LOC342784	14767	1	MA0143.4	SOX2	Gain	2.8858824120825592	0.8338106194049576	0.8947983333833934
+22	GRCh38	chr18	60182354	60182354		G	C		PASS	outside supplied masks	Scanned	Both	EH38E3272338	CTCF				LOC342784	14012	2	MA0079.3	SP1	Loss	-3.274102092760555	0.871467648040603	0.8461714730365771
+23	GRCh38	chr18	60183122	60183122		A	G		PASS	outside supplied masks	Scanned	No signal						LOC342784	13244	0						
+24	GRCh38	chr18	60184205	60184205		C	T		PASS	outside supplied masks	Scanned	No signal						LOC342784	12161	0						
+25	GRCh38	chr18	60186911	60186911		A	C		PASS	outside supplied masks	Scanned	No signal						LOC342784	9455	0						
+26	GRCh38	chr18	60188653	60188653		G	C		PASS	outside supplied masks	Scanned	Motif only						LOC342784	7713	3	MA0079.3	SP1	Gain	14.092509404155976	0.7743335312210363	0.8832142484477971
+27	GRCh38	chr18	60190489	60190490		A	AT		PASS	outside supplied masks	Indel / MNV	Track only	EH38E1921653	dELS				LOC342784	5876	0						
+31	GRCh38	chr18	60201143	60201143		G	A		PASS	outside supplied masks	Scanned	No signal						LOC342784	4777	0						
+32	GRCh38	chr18	60207572	60207572		T	A		PASS	outside supplied masks	Scanned	No signal						LOC342784	11206	0						
+33	GRCh38	chr18	60245470	60245470		C	T		PASS	outside supplied masks	Scanned	Track only	EH38E4185099	CA				LOC105372155	48689	0						
+34	GRCh38	chr18	60249319	60249319		A	C		PASS	outside supplied masks	Scanned	No signal						LOC105372155	44840	0						
+35	GRCh38	chr18	60252013	60252013		G	A		PASS	outside supplied masks	Scanned	No signal						LOC105372155	42146	0						
+36	GRCh38	chr18	60252307	60252308		G	GTT		PASS	outside supplied masks	Indel / MNV	No signal						LOC105372155	41851	0						
+37	GRCh38	chr18	60252829	60252830		A	AT		PASS	outside supplied masks	Indel / MNV	No signal						LOC105372155	41329	0						
+38	GRCh38	chr18	60254200	60254200		A	T		PASS	outside supplied masks	Scanned	No signal						LOC105372155	39959	0						
+39	GRCh38	chr18	60256247	60256247		C	A		PASS	outside supplied masks	Scanned	Motif only						LOC105372155	37912	2	MA0137.4	STAT1	Loss	-4.354502686316164	0.8826178151788502	0.8427533551817789
+40	GRCh38	chr18	60256699	60256699		T	C		PASS	outside supplied masks	Scanned	No signal						LOC105372155	37460	0						
+41	GRCh38	chr18	60258223	60258223		C	T		PASS	outside supplied masks	Scanned	Motif only						LOC105372155	35936	4	MA0047.3	FOXA2	Gain	6.964662263704761	0.7704179626405689	0.9080777164580245
+42	GRCh38	chr18	60258273	60258273		C	A		PASS	outside supplied masks	Scanned	No signal						LOC105372155	35886	0						
+43	GRCh38	chr18	60258431	60258431		C	T		PASS	outside supplied masks	Scanned	No signal						LOC105372155	35728	0						
+44	GRCh38	chr18	60258588	60258588		C	T		PASS	outside supplied masks	Scanned	No signal						LOC105372155	35571	0						
+45	GRCh38	chr18	60258647	60258648		AT	A		PASS	outside supplied masks	Indel / MNV	No signal						LOC105372155	35511	0						
+46	GRCh38	chr18	60259029	60259029		C	T		PASS	outside supplied masks	Scanned	No signal						LOC105372155	35130	0						
+47	GRCh38	chr18	60259043	60259044		C	CA		PASS	outside supplied masks	Indel / MNV	No signal						LOC105372155	35115	0						
+48	GRCh38	chr18	60259506	60259506		T	C		PASS	outside supplied masks	Scanned	No signal						LOC105372155	34653	0						
+49	GRCh38	chr18	60260425	60260425		C	G		PASS	outside supplied masks	Scanned	No signal						LOC105372155	33734	0						
+50	GRCh38	chr18	60260637	60260637		C	T		PASS	outside supplied masks	Scanned	Motif only						LOC105372155	33522	2	MA0132.2	PDX1	Gain	13.799787528544284	0.6931460826205531	0.8714902443618365
+51	GRCh38	chr18	60265865	60265865		G	A		PASS	outside supplied masks	Scanned	No signal						LOC105372155	28294	0						
+52	GRCh38	chr18	60266934	60266934		C	T		PASS	outside supplied masks	Scanned	No signal						LOC105372155	27225	0						
+53	GRCh38	chr18	60267005	60267005		T	C		PASS	outside supplied masks	Scanned	No signal						LOC105372155	27154	0						
+54	GRCh38	chr18	60267634	60267634		G	A		PASS	outside supplied masks	Scanned	Both	EH38E3272358	dELS				LOC105372155	26525	1	MA0132.2	PDX1	Gain	13.799787528544284	0.7910647554116115	0.9694089171528948
+55	GRCh38	chr18	60268569	60268570		T	TA		PASS	outside supplied masks	Indel / MNV	No signal						LOC105372155	25589	0						
+56	GRCh38	chr18	60272557	60272557		A	G		PASS	outside supplied masks	Scanned	Track only	EH38E4185101	CA				LOC105372155	21602	0						
+57	GRCh38	chr18	60273301	60273302		A	AG		PASS	outside supplied masks	Indel / MNV	No signal						LOC105372155	20857	0						
+58	GRCh38	chr18	60273945	60273945		C	A		PASS	outside supplied masks	Scanned	No signal						LOC105372155	20214	0						
+59	GRCh38	chr18	60274572	60274572		T	G		PASS	outside supplied masks	Scanned	No signal						LOC105372155	19587	0						
+60	GRCh38	chr18	60274878	60274878		C	G		PASS	outside supplied masks	Scanned	Motif only						LOC105372155	19281	1	MA0143.4	SOX2	Gain	5.977574544593294	0.762315443660413	0.8886402741816107
+61	GRCh38	chr18	60275195	60275196		T	TTC		PASS	outside supplied masks	Indel / MNV	No signal						LOC105372155	18963	0						
+62	GRCh38	chr18	60275903	60275903		T	G		PASS	outside supplied masks	Scanned	Motif only						LOC105372155	18256	2	MA0036.2	GATA2	Loss	-13.032217958178059	0.9171176821340015	0.7941430566612047
+63	GRCh38	chr18	60276192	60276192		T	C		PASS	outside supplied masks	Scanned	Motif only						LOC105372155	17967	1	MA0036.2	GATA2	Loss	-13.079984707033974	0.8978168851232022	0.7743915230168207
+64	GRCh38	chr18	60277997	60277998		C	CAT		PASS	outside supplied masks	Indel / MNV	No signal						LOC105372155	16161	0						
+65	GRCh38	chr18	60278171	60278171		G	T		PASS	outside supplied masks	Scanned	Track only	EH38E1921676	dELS				LOC105372155	15988	0						
+66	GRCh38	chr18	60278720	60278720		G	C		PASS	outside supplied masks	Scanned	Both	EH38E4185104	TF				LOC105372155	15439	2	MA0046.3	HNF1A	Stronger	4.432011482860796	0.9049356887351917	0.9504776610968849
+67	GRCh38	chr18	60280167	60280170		ATCC	A		PASS	outside supplied masks	Indel / MNV	No signal						LOC105372155	13989	0						
+68	GRCh38	chr18	60280191	60280191		T	C		PASS	outside supplied masks	Scanned	No signal						LOC105372155	13968	0						
+69	GRCh38	chr18	60280865	60280865		T	C		PASS	outside supplied masks	Scanned	Motif only						LOC105372155	13294	1	MA0132.2	PDX1	Loss	-13.799787528544286	0.9090195130291123	0.7306753512878289
+70	GRCh38	chr18	60280980	60280980		A	G		PASS	outside supplied masks	Scanned	Motif only						LOC105372155	13179	1	MA0794.1	PROX1	Gain	6.527637671469648	0.8035661892060864	0.8669878278509738
+71	GRCh38	chr18	60281113	60281113		A	G		PASS	outside supplied masks	Scanned	Motif only						LOC105372155	13046	1	MA0143.4	SOX2	Gain	4.014442568204245	0.7730092348475357	0.857846951764705
+72	GRCh38	chr18	60281841	60281842		A	ATT		PASS	outside supplied masks	Indel / MNV	Track only	EH38E4185106	CA				LOC105372155	12317	0						
+73	GRCh38	chr18	60282622	60282622		C	T		PASS	outside supplied masks	Scanned	No signal						LOC105372155	11537	0						
+74	GRCh38	chr18	60287587	60287587		T	A		PASS	outside supplied masks	Scanned	No signal						LOC105372155	6572	0						
+75	GRCh38	chr18	60287680	60287680		A	G		PASS	outside supplied masks	Scanned	Motif only						LOC105372155	6479	2	MA0132.2	PDX1	Loss	-13.799787528544286	0.9317270584947315	0.753382896753448
+77	GRCh38	chr18	60306595	60306596		TG	T		PASS	outside supplied masks	Indel / MNV	No signal						LOC105372155	12436	0						
+78	GRCh38	chr18	60307566	60307566		G	A		PASS	outside supplied masks	Scanned	Motif only						LOC105372155	13407	2	MA0132.2	PDX1	Gain	13.799787528544286	0.6787124761016259	0.8570566378429094
+79	GRCh38	chr18	60313824	60313824		G	A		PASS	outside supplied masks	Scanned	No signal						LOC105372155	19665	0						
+80	GRCh38	chr18	60318295	60318295		A	G		PASS	outside supplied masks	Scanned	No signal						LOC105372155	24136	0						
+81	GRCh38	chr18	60321716	60321716		A	G		PASS	outside supplied masks	Scanned	No signal						LOC105372155	27557	0						
+82	GRCh38	chr18	60328095	60328095		T	C		PASS	outside supplied masks	Scanned	No signal						LOC105372155	33936	0						
+83	GRCh38	chr18	60328164	60328164		T	C		PASS	outside supplied masks	Scanned	No signal						LOC105372155	34005	0						
+84	GRCh38	chr18	60331760	60331760		G	A		PASS	outside supplied masks	Scanned	No signal						LOC105372155	37601	0						
+85	GRCh38	chr18	60337249	60337249		T	C		PASS	outside supplied masks	Scanned	Motif only						MC4R	35526	1	MA0036.2	GATA2	Loss	-13.096879836303781	0.8636683390314848	0.7400835510928363
+86	GRCh38	chr18	60337363	60337363		G	A		PASS	outside supplied masks	Scanned	No signal						MC4R	35412	0						
+87	GRCh38	chr18	60337584	60337584		C	G		PASS	outside supplied masks	Scanned	Motif only						MC4R	35191	1	MA0079.3	SP1	Loss	-13.70552439716406	0.9064513548876678	0.8005605384591892
+88	GRCh38	chr18	60337759	60337759		A	G		PASS	outside supplied masks	Scanned	No signal						MC4R	35016	0						
+89	GRCh38	chr18	60338751	60338751		T	C		PASS	outside supplied masks	Scanned	No signal						MC4R	34024	0						
+90	GRCh38	chr18	60338793	60338793		A	G		PASS	outside supplied masks	Scanned	No signal						MC4R	33982	0						
+91	GRCh38	chr18	60339435	60339435		T	C		PASS	outside supplied masks	Scanned	No signal						MC4R	33340	0						
+92	GRCh38	chr18	60342646	60342646		C	T		PASS	outside supplied masks	Scanned	No signal						MC4R	30129	0						
+93	GRCh38	chr18	60342687	60342687		G	A		PASS	outside supplied masks	Scanned	Motif only						MC4R	30088	3	MA0076.2	ELK4	Gain	12.742940950666588	0.7974714935654326	0.926408615024119
+94	GRCh38	chr18	60343812	60343812		A	G		PASS	outside supplied masks	Scanned	Motif only						MC4R	28963	1	MA0079.3	SP1	Gain	14.092509404155976	0.7834485085973566	0.8923292258241172
+95	GRCh38	chr18	60350016	60350016		T	C		PASS	outside supplied masks	Scanned	No signal						MC4R	22759	0						
+96	GRCh38	chr18	60353776	60353776		A	G		PASS	outside supplied masks	Scanned	No signal						MC4R	18999	0						
+97	GRCh38	chr18	60354211	60354212		C	CAT		PASS	outside supplied masks	Indel / MNV	No signal						MC4R	18563	0						
+98	GRCh38	chr18	60354229	60354229		C	T		PASS	outside supplied masks	Scanned	Motif only						MC4R	18546	4	MA0047.3	FOXA2	Gain	6.964662263704761	0.7246120889864751	0.8622718428039307
+99	GRCh38	chr18	60355391	60355391		A	G		PASS	outside supplied masks	Scanned	No signal						MC4R	17384	0						
+100	GRCh38	chr18	60356109	60356109		G	C		PASS	outside supplied masks	Scanned	Motif only						MC4R	16666	2	MA0079.3	SP1	Gain	14.080401177416153	0.7501955484239861	0.8589827157815243
+101	GRCh38	chr18	60379599	60379600		T	TG		PASS	outside supplied masks	Indel / MNV	No signal						MC4R	6824	0						
+102	GRCh38	chr18	60382447	60382448		TA	T		PASS	outside supplied masks	Indel / MNV	No signal						MC4R	9672	0						
+103	GRCh38	chr18	60388673	60388673		C	T		PASS	outside supplied masks	Scanned	Motif only						MC4R	15898	6	MA0079.3	SP1	Gain	12.426002613329361	0.7662668030781964	0.8622718535628112
+104	GRCh38	chr18	60391478	60391478		A	G		PASS	outside supplied masks	Scanned	Motif only						MC4R	18703	2	MA0036.2	GATA2	Loss	-13.096879836303781	0.895460043105272	0.7718752551666235
+105	GRCh38	chr18	60423518	60423522		CATAT	C		PASS	outside supplied masks	Indel / MNV	No signal						MC4R	50743	0						
+106	GRCh38	chr18	60426506	60426506		C	G		PASS	outside supplied masks	Scanned	Motif only						MC4R	53731	2	MA0047.3	FOXA2	Loss	-5.772429595403021	0.890711834017361	0.7766171073896436
+107	GRCh38	chr18	60426538	60426538		C	T		PASS	outside supplied masks	Scanned	No signal						MC4R	53763	0						
+108	GRCh38	chr18	60426669	60426669		T	G		PASS	outside supplied masks	Scanned	No signal						MC4R	53894	0						
+109	GRCh38	chr18	60426941	60426941		C	T		PASS	outside supplied masks	Scanned	No signal						MC4R	54166	0						
+110	GRCh38	chr18	60426966	60426966		G	T		PASS	outside supplied masks	Scanned	No signal						MC4R	54191	0						
+111	GRCh38	chr18	60427403	60427403		G	A		PASS	outside supplied masks	Scanned	No signal						MC4R	54628	0						
+112	GRCh38	chr18	60428214	60428214		G	A		PASS	outside supplied masks	Scanned	No signal						MC4R	55439	0						
+113	GRCh38	chr18	60428786	60428786		G	A		PASS	outside supplied masks	Scanned	No signal						MC4R	56011	0						
+114	GRCh38	chr18	60429296	60429296		G	C		PASS	outside supplied masks	Scanned	No signal						MC4R	56521	0						
+115	GRCh38	chr18	60429366	60429366		C	G		PASS	outside supplied masks	Scanned	Motif only						MC4R	56591	4	MA0047.3	FOXA2	Loss	-6.334384134496299	0.9242523117318887	0.7990502951051538
+116	GRCh38	chr18	60429922	60429922		C	A		PASS	outside supplied masks	Scanned	No signal						MC4R	57147	0						
+117	GRCh38	chr18	60430258	60430259		T	TAA		PASS	outside supplied masks	Indel / MNV	No signal						MC4R	57483	0						
+118	GRCh38	chr18	60431001	60431001		T	C		PASS	outside supplied masks	Scanned	No signal						MC4R	58226	0						
+119	GRCh38	chr18	60431552	60431552		C	T		PASS	outside supplied masks	Scanned	No signal						MC4R	58777	0						
+120	GRCh38	chr18	60431861	60431861		A	G		PASS	outside supplied masks	Scanned	No signal						MC4R	59086	0						
+121	GRCh38	chr18	60432642	60432642		G	A		PASS	outside supplied masks	Scanned	No signal						MC4R	59867	0						
+122	GRCh38	chr18	60432719	60432719		T	G		PASS	outside supplied masks	Scanned	No signal						MC4R	59944	0						
+123	GRCh38	chr18	60432778	60432778		T	C		PASS	outside supplied masks	Scanned	Motif only						MC4R	60003	2	MA0058.3	MAX	Gain	4.905108390266509	0.8016411993244821	0.8641920423745549
+124	GRCh38	chr18	60432822	60432822		A	C		PASS	outside supplied masks	Scanned	Motif only						MC4R	60047	1	MA1540.1	NR5A1	Gain	5.868351920983253	0.7782909618461393	0.8673909759894819
+125	GRCh38	chr18	60433034	60433034		A	T		PASS	outside supplied masks	Scanned	Motif only						MC4R	60259	6	MA0046.3	HNF1A	Gain	8.379072516944849	0.8078241837254209	0.8939249283780516
+126	GRCh38	chr18	60433136	60433136		T	A		PASS	outside supplied masks	Scanned	No signal						MC4R	60361	0						
+127	GRCh38	chr18	60434148	60434148		C	T		PASS	outside supplied masks	Scanned	No signal						MC4R	61373	0						
+128	GRCh38	chr18	60434387	60434387		C	G		PASS	outside supplied masks	Scanned	Motif only						MC4R	61612	1	MA0079.3	SP1	Loss	-3.274102092760555	0.8544805298745122	0.8291843548704865
+129	GRCh38	chr18	60434404	60434405		GA	G		PASS	outside supplied masks	Indel / MNV	No signal						MC4R	61629	0						
+130	GRCh38	chr18	60434713	60434713		G	A		PASS	outside supplied masks	Scanned	Motif only						LOC101901828	61775	1	MA0099.4	FOS::JUN	Gain	6.811642280460702	0.7745052862210527	0.8831811647012453
+131	GRCh38	chr18	60436430	60436430		A	T		PASS	outside supplied masks	Scanned	No signal						LOC101901828	60058	0						
+132	GRCh38	chr18	60436880	60436881		TA	T		PASS	outside supplied masks	Indel / MNV	No signal						LOC101901828	59607	0						
+133	GRCh38	chr18	60437719	60437719		A	G		PASS	outside supplied masks	Scanned	No signal						LOC101901828	58769	0						
+134	GRCh38	chr18	60437864	60437864		T	C		PASS	outside supplied masks	Scanned	No signal						LOC101901828	58624	0						
+135	GRCh38	chr18	60438073	60438073		T	C		PASS	outside supplied masks	Scanned	Motif only						LOC101901828	58415	2	MA0516.1	SP2	Loss	-8.861086905995395	0.8638492381532772	0.7815834620090731
+136	GRCh38	chr18	60438083	60438083		A	G		PASS	outside supplied masks	Scanned	No signal						LOC101901828	58405	0						
+137	GRCh38	chr18	60438168	60438168		G	C		PASS	outside supplied masks	Scanned	Motif only						LOC101901828	58320	2	MA0132.2	PDX1	Gain	12.270003253378444	0.7542921391902258	0.9128658447824478
+138	GRCh38	chr18	60438261	60438261		A	G		PASS	outside supplied masks	Scanned	No signal						LOC101901828	58227	0						
+139	GRCh38	chr18	60438274	60438274		G	A		PASS	outside supplied masks	Scanned	Motif only						LOC101901828	58214	2	MA0076.2	ELK4	Loss	-12.742940950666588	0.8626493666673659	0.7337122452086795
+140	GRCh38	chr18	60438825	60438825		G	A		PASS	outside supplied masks	Scanned	Motif only						LOC101901828	57663	1	MA0058.3	MAX	Loss	-4.383324078672265	0.8594159051679008	0.8035189514886084
+141	GRCh38	chr18	60439469	60439469		T	C		PASS	outside supplied masks	Scanned	No signal						LOC101901828	57019	0						
+142	GRCh38	chr18	60440017	60440017		T	G		PASS	outside supplied masks	Scanned	Motif only						LOC101901828	56471	2	MA0140.2	GATA1::TAL1	Loss	-13.17913156639553	0.8908961172217073	0.7638566413163699
+143	GRCh38	chr18	60441413	60441413		C	T		PASS	outside supplied masks	Scanned	Motif only						LOC101901828	55075	2	MA0140.2	GATA1::TAL1	Gain	13.274814914450836	0.7755707966493117	0.9035326066499249
+144	GRCh38	chr18	60442913	60442913		C	G		PASS	outside supplied masks	Scanned	Motif only						LOC101901828	53575	1	MA0493.2	KLF1	Gain	8.814849458604527	0.7438566005198147	0.8601664415396139
+145	GRCh38	chr18	60444357	60444358		GT	G		PASS	outside supplied masks	Indel / MNV	No signal						LOC101901828	52130	0						
+146	GRCh38	chr18	60445815	60445815		A	G		PASS	outside supplied masks	Scanned	Motif only						LOC101901828	50673	1	MA0058.3	MAX	Gain	4.905108390266509	0.7987242596654185	0.8612751027154916

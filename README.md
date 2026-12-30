@@ -1,10 +1,18 @@
 # CisTrace 1.1.0
 
-CisTrace screens human DNA for candidate intergenic cis-regulatory elements. Open **dist/index.html** in a current Chrome or Firefox browser. No installation, sign-in, server or internet connection is required for screening. The standalone HTML is identical to that file.
+CisTrace screens human DNA for candidate intergenic cis-regulatory elements. It runs locally in a modern web browser.
+
+## Start the app
+
+1. [Download the repository ZIP](https://github.com/YangSM2026/CisTrace/archive/refs/heads/main.zip) and extract the entire folder.
+2. Open [dist/index.html](dist/index.html) from the extracted folder in Chrome or Firefox. Keep all four GRCh38 JavaScript files beside it. The app works offline without a server or installation.
+3. Choose a region or use **New screen** to analyze your own VCF or FASTA. Keep patient files and private results out of the repository.
+
+For a single portable HTML file, run `python3 build.py` from the extracted project folder. This uses the four local data files to reconstruct `reference/GRCh38.json` and create `dist/CisTrace_1.1.0.html`. The portable file is byte-identical to the standalone 1.1.0 release. Its SHA-256 digest is `b6a009e1d19c92ad688442d77c3983c9fef6b46eb1bef7663ec84b65022f2c44`.
 
 The first screen uses public Genome in a Bottle (GIAB) HG002 variant calls from NCBI. Select the **MC4R**, **MEN1**, **AIP** or **GH1** region. **Switch to FASTA** loads NCBI RefSeq DNA from the same region. **Scan full region** then screens the continuous RefSeq interval without preselecting enhancers. Select **Patterns** for recurring motifs and short DNA words, **Run log** for exclusions and provenance, or **Guide → Regional files** to save inputs. **New screen** starts a local analysis. The browser does not upload files. Clear the session by reloading or using **Clear session**. Keep your own inputs and exports secure.
 
-The default GRCh38 tracks include NCBI Homo sapiens Annotation Release 110 and the ENCODE SCREEN v4 registry on chromosomes 1–22, X and Y. The HTML contains these tracks, 32 versioned human JASPAR profiles and the four regional examples. It includes reference DNA only for the examples. For your own data, explicitly provide matching DNA for allele scoring, even if your variants fall in an example region. See [METHODS.md](METHODS.md) for the exact rules and limitations.
+The default GRCh38 tracks include NCBI Homo sapiens Annotation Release 110 and the ENCODE SCREEN v4 registry on chromosomes 1–22, X and Y. The offline app contains these tracks, 32 versioned human JASPAR profiles and the four regional examples. It includes reference DNA only for the examples. For your own data, explicitly provide matching DNA for allele scoring, even if your variants fall in an example region. See [METHODS.md](METHODS.md) for the exact rules and limitations.
 
 ## Inputs and results
 
@@ -85,7 +93,7 @@ The browser accepts at most 100,000 distinct records after initial variant parsi
 
 ## Build and verify
 
-Run from the project root. Node 22 or newer is recommended for tests. Python 3 standard library builds the single-file app. Only the optional export inspection uses python-pptx. The statistical cross-check additionally uses SciPy. No dependency installation is required to use the HTML app.
+Run from the project root. Run the build first so the local tests can read the reconstructed reference file. After building, use `sha256sum -c SHA256SUMS.txt` on Linux or `shasum -a 256 -c SHA256SUMS.txt` on macOS to verify the release. Node 22 or newer is recommended for tests. Python 3 standard library builds the single-file app. Only the optional export inspection uses python-pptx. The statistical cross-check additionally uses SciPy. No dependency installation is required to use the HTML app.
 
 ```bash
 python3 build.py

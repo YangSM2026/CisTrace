@@ -1,0 +1,243 @@
+{
+  "software": "CisTrace 1.1.0",
+  "source": "MC4R",
+  "ncbiRegion": {
+    "chrom": "18",
+    "start1": 60100001,
+    "end1": 60450000,
+    "accession": "NC_000018.10",
+    "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NC_000018.10&db=nuccore&report=fasta&from=60100001&to=60450000&retmode=text",
+    "sha256": "eaacc09ae434421316dbadf2ce29484f11d0b9d83abec35e7b0983e6ccdc3844",
+    "sites": 142,
+    "verified": 142,
+    "queries": 61,
+    "controls": 58
+  },
+  "vcfOrigin": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/NISTv4.2.1/GRCh38/HG002_GRCh38_1_22_v4.2.1_benchmark.vcf.gz",
+  "vcfSourceDigest": "adb4d4a50048aa13353a06b84fcfcbca09a5d17525efaa4cea44f8822e81175c",
+  "annotationSources": {
+    "genes": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9606/110/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_genomic.gff.gz",
+      "sha256": "e7afdb4c789fdd03e0088afd1f57e466513301d23934861833fc4c0cf25c5220",
+      "spans": 108547
+    },
+    "elements": {
+      "url": "https://downloads.wenglab.org/Registry-V4/GRCh38-cCREs.bed",
+      "sha256": "a292aea64edea7efbef275140b78116efdef1bea5b729dc9e5513421dc868dda",
+      "records": 2348854
+    }
+  },
+  "settings": {
+    "mode": "vcf",
+    "build": "GRCh38",
+    "up": 2000,
+    "down": 500,
+    "threshold": 0.85,
+    "delta": 2,
+    "k": 6,
+    "unmasked": false,
+    "requirePass": false,
+    "bundled": true
+  },
+  "profiles": "JASPAR CC BY 4.0",
+  "stats": {
+    "total": 143,
+    "sampleCount": 0,
+    "reasons": {
+      "Gene body": 3,
+      "Promoter or PLS": 3
+    },
+    "warnings": [
+      "Indels and multi-base substitutions use interval evidence only. No motif change was inferred."
+    ],
+    "scanned": 111,
+    "partial": 0,
+    "noDNA": 0,
+    "nonSNV": 26,
+    "ambiguous": 0,
+    "nSites": 87,
+    "nGene": 2080,
+    "nTx": 0,
+    "nElement": 57266,
+    "nBases": 4551,
+    "profiles": [
+      [
+        "MA0018.3",
+        "CREB1",
+        12
+      ],
+      [
+        "MA0139.1",
+        "CTCF",
+        19
+      ],
+      [
+        "MA0076.2",
+        "ELK4",
+        11
+      ],
+      [
+        "MA0112.3",
+        "ESR1",
+        17
+      ],
+      [
+        "MA0258.1",
+        "ESR2",
+        18
+      ],
+      [
+        "MA0098.3",
+        "ETS1",
+        10
+      ],
+      [
+        "MA0099.4",
+        "FOS::JUN",
+        9
+      ],
+      [
+        "MA0148.4",
+        "FOXA1",
+        12
+      ],
+      [
+        "MA0047.3",
+        "FOXA2",
+        11
+      ],
+      [
+        "MA0481.3",
+        "FOXP1",
+        11
+      ],
+      [
+        "MA0062.3",
+        "GABPA",
+        14
+      ],
+      [
+        "MA0140.2",
+        "GATA1::TAL1",
+        18
+      ],
+      [
+        "MA0036.2",
+        "GATA2",
+        14
+      ],
+      [
+        "MA1104.2",
+        "GATA6",
+        13
+      ],
+      [
+        "MA0046.3",
+        "HNF1A",
+        13
+      ],
+      [
+        "MA0114.4",
+        "HNF4A",
+        13
+      ],
+      [
+        "MA0493.2",
+        "KLF1",
+        9
+      ],
+      [
+        "MA0058.3",
+        "MAX",
+        10
+      ],
+      [
+        "MA0147.3",
+        "MYC",
+        12
+      ],
+      [
+        "MA0104.4",
+        "MYCN",
+        12
+      ],
+      [
+        "MA0113.3",
+        "NR3C1",
+        17
+      ],
+      [
+        "MA1540.1",
+        "NR5A1",
+        11
+      ],
+      [
+        "MA0132.2",
+        "PDX1",
+        8
+      ],
+      [
+        "MA0784.1",
+        "POU1F1",
+        14
+      ],
+      [
+        "MA0794.1",
+        "PROX1",
+        12
+      ],
+      [
+        "MA0138.2",
+        "REST",
+        21
+      ],
+      [
+        "MA0143.4",
+        "SOX2",
+        11
+      ],
+      [
+        "MA0079.3",
+        "SP1",
+        11
+      ],
+      [
+        "MA0516.1",
+        "SP2",
+        15
+      ],
+      [
+        "MA0080.5",
+        "SPI1",
+        20
+      ],
+      [
+        "MA0137.4",
+        "STAT1",
+        9
+      ],
+      [
+        "MA0106.3",
+        "TP53",
+        18
+      ]
+    ],
+    "nBackground": 0
+  },
+  "retained": 137,
+  "unverified": 0,
+  "patternSummary": {
+    "canonicalFamily": 2080,
+    "callable": 111,
+    "control": 0,
+    "queryGC": null,
+    "controlGC": null
+  },
+  "coordinateConvention": "BED 0-based half-open. Report positions and FASTA headers 1-based inclusive. Unmapped FASTA uses relative positions.",
+  "method": "Log2 odds with pseudocount 0.5 per base and uniform background. ALT minus REF on the same window. Candidate evidence only.",
+  "references": [
+    "10.1038/s41586-025-09909-9",
+    "10.1093/nar/gkaf1209",
+    "10.1093/bioinformatics/btv470"
+  ]
+}
